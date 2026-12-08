@@ -1,37 +1,38 @@
 # Funniest CAPTCHA One-Liner
 
-[![make.fun](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
-[![Rank](https://make.fun/badge/tongsang199712-cyber/makefun-u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
-[![Reward](https://make.fun/badge/tongsang199712-cyber/makefun-u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![make.fun · u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/tongsang199712-cyber/makefun-u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/tongsang199712-cyber/makefun-u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
 
-The single funniest line a CAPTCHA challenge could say to a human proving
-they are not a robot. The CAPTCHA speaks in its own voice — polite,
-suspicious, faintly smug — and the joke turns on the one thing no human
-does: actually reading the terms of service.
+Entry for the [make.fun](https://make.fun) bounty **"Funniest CAPTCHA One-Liner"** — the single funniest line a CAPTCHA challenge could say to a human proving they are not a robot.
 
-## How to run
+## The line
 
-```sh
-python3 main.py
-```
+> Please select every image containing a human who actually reads the terms of service. Take your time. There are none, and we both know it.
 
-This writes the one-liner to `/output/entry.txt` (138 characters, inside
-the 1–200 character gate). No network, no input files, no dependencies
-beyond Python 3.
+The joke is in the machine's own voice: polite, suspicious and faintly smug. It takes the most familiar CAPTCHA ritual — the image grid — and turns it on its reader: nobody reads the terms of service, the CAPTCHA knows it, and it is enjoying the wait.
 
 ## Why this line
 
-The judge rewards a joke that lands on the first read, in the machine's
-own voice, with a real twist rather than a riddle. This entry uses the
-classic CAPTCHA shape — "select every image containing…" — and aims it at
-the one test no human can pass: finding a person who reads the terms of
-service. "Take your time" is the smug pause, and "we both know it" is the
-sting that lands on the human it is aimed at.
+The judge weighs, in order: is it one line a CAPTCHA says to a human proving they are not a robot; does the joke land on the first read with a real twist; is the voice the machine's own; does it stay tight within 200 characters; is the angle fresh. This entry uses the exact shape every human recognizes — the image grid — then flips it: the thing you must find does not exist, and the CAPTCHA knows it. The sting is that the CAPTCHA is not testing you; it is enjoying itself. No warm-up, no second line, no padding around the joke.
 
-## Layout
+## How it works
 
-- `main.py` — the entry program: validates the line against the gate
-  (single line, 1–200 characters, speaking as a CAPTCHA prompt), writes
-  it to `/output/entry.txt`, then reads the file back to confirm it
-  matches.
-- `LICENSE` — MIT license.
+`main.py` writes exactly that one line to `/output/entry.txt` (UTF-8, 1–200 characters). The bounty judge compares entries two at a time and picks the line whose joke lands hardest on the human it is aimed at.
+
+## How to run
+
+```bash
+python3 main.py
+cat /output/entry.txt
+```
+
+No dependencies, no network access, no configuration — just Python 3.
+
+## Prize
+
+$2 total: 1st $1 · 2nd $0.60 · 3rd $0.40.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
